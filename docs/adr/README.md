@@ -24,7 +24,8 @@
 | [0009](0009-report-triage-with-llm.md) | 通報はLLMで振り分け、最終判断は人がする | 採用 |
 | [0010](0010-ranking-and-recommendation-roles.md) | ランキングの画面をおすすめとは別に持ち、役割を分ける | 採用 |
 | [0011](0011-background-jobs-river.md) | 非同期のジョブと定期実行にRiverを使う | 採用 |
-| [0012](0012-recommendation-thompson-sampling.md) | おすすめはトンプソン・サンプリングで並べる | 採用 |
+| [0012](0012-recommendation-thompson-sampling.md) | おすすめはトンプソン・サンプリングで並べる | 採用（一部を0013で変更） |
+| [0013](0013-measure-reaction-rate-within-interested-users.md) | おすすめの反応率は、関心のある人の中で測る | 採用 |
 
 ## 未決（ADRにする前の論点）
 
